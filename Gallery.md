@@ -108,6 +108,46 @@ Description: Custom mineshafts reworked from mod below. Shaft 1 - 2 contains 5 c
 Credit: Base structure: [Yung's Better Mineshafts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge), adding it to RWG: WanderingPoet  
 ![2020-10-28_18 27 14](https://user-images.githubusercontent.com/71413112/97503836-2a21d000-194c-11eb-944a-6db8d004fb3f.png)
 ![2020-10-28_18 29 47](https://user-images.githubusercontent.com/71413112/97503841-2b52fd00-194c-11eb-9023-3ed5035981ef.png)  
+**BT_SHIPWRECK (BACK, FRONT, WHOLE)**  
+Type: Underwater (Oceans recommended)  
+Description: Shipwrecks at the bottom of the ocean. Will either be the back half, front half, or whole depending on schematic. Each shipwreck has at least 1 chest.  
+Credit: Repurposed from: [https://www.planetminecraft.com/project/ship-wreck-3297108/](https://www.planetminecraft.com/project/ship-wreck-3297108/)  
+  
+**BT_SILVERTRAP**  
+Type: Underground  
+Description: A fiendish trap! The stone is infested, and inside rests a silverfish spawner and 1 chest.  
+Credit: Davitdon  
+  
+**BT_SKYBISON**  
+Type: Sky  
+Description: A friendly sky bison from a popular cartoon  
+Credit: \_Strawberrycow\_  
+  
+**BT_SPRUCELOG**  
+Type: Overworld (Tagia forest recommended)  
+Description: A spruce log with some mushrooms  
+Credit: WanderingPoet  
+  
+**BT_STRONGHOLD**  
+Type: Underground  
+Description: Replaces vanilla stronghold. Includes 1 empty end portal, # chests, a sand maze, and a library  
+Credit: Davitdon  
+  
+**BT_WAGON**  
+Type: Overworld  
+Description: An abandoned wagon loaded with cargo. Contains 3 chests  
+Credit: andreaisloading  
+  
+**BT_WATERRUIN 1 - 5**  
+Type: Underwater  
+Description: replaces vanilla ocean ruins. Most ruins have 1 chest, and will spawn a set amount of drowned  
+Credit:  repurposed from: [https://www.planetminecraft.com/project/a-set-of-decorative-ruins/](https://www.planetminecraft.com/project/a-set-of-decorative-ruins/)  
+  
+**BT_WITCHHUT**  
+Type: Overworld (Swamp recommended)  
+Description: Replacement for vanilla witch hut. Includes 1 chest and 1 witch  
+Credit: ???  
+  
 
 
 
