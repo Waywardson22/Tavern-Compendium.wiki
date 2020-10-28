@@ -102,5 +102,12 @@ Credit: WanderingPoet + Davitdon
 ![2020-10-28_18 20 41](https://user-images.githubusercontent.com/71413112/97503079-bd5a0600-194a-11eb-8cb0-43624057b2cb.png)
 ![2020-10-28_18 21 02](https://user-images.githubusercontent.com/71413112/97503081-bdf29c80-194a-11eb-95f1-37dd5480fdd8.png)
 ![2020-10-28_18 21 51](https://user-images.githubusercontent.com/71413112/97503083-be8b3300-194a-11eb-8885-2c0bcf426dd0.png)  
+**BT_SHAFT 1 - 4**  
+Type: Underground  
+Description: Custom mineshafts reworked from mod below. Shaft 1 - 2 contains 5 chests, and two cave spider spawners, Shaft 3 - 4 contains 7 chests, and 1 cave spider spawner  
+Credit: Base structure: [Yung's Better Mineshafts](https://www.curseforge.com/minecraft/mc-mods/yungs-better-mineshafts-forge), adding it to RWG: WanderingPoet  
+![2020-10-28_18 27 14](https://user-images.githubusercontent.com/71413112/97503836-2a21d000-194c-11eb-944a-6db8d004fb3f.png)
+![2020-10-28_18 29 47](https://user-images.githubusercontent.com/71413112/97503841-2b52fd00-194c-11eb-9023-3ed5035981ef.png)  
+
 
 
