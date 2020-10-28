@@ -8,7 +8,7 @@ Type: Overworld (Beach recommended)
 Description: Jungle log trees that have banana player heads hidden at the top. Leaves are persistent.  
 Credit: [https://www.planetminecraft.com/project/palm-trees-pack/](https://www.planetminecraft.com/project/palm-trees-pack/)  
 ![2020-10-28_15 35 28](https://user-images.githubusercontent.com/71413112/97487864-d73c1e80-1933-11eb-828d-3c2cd52c01e5.png)  
-**BT_BIRCHLOG 1 - 2**  
+**BT_BIRCHLOG**  
 Type: Overworld (Birch forest recommended)  
 Description: Birch log with red mushrooms  
 Credit: WanderingPoet  
