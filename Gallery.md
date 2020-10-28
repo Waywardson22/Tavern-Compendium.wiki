@@ -16,7 +16,7 @@ Credit: WanderingPoet
 **BT_BLUESHIP**  
 Type: Overworld (Oceans recommended)  
 Description: Ship with a blue sail. Contains 1 chest in the hull.  
-Credit: _Strawberrycow_  
+Credit: \_Strawberrycow\_  
 ![2020-10-28_16 06 00](https://user-images.githubusercontent.com/71413112/97490819-bb3a7c00-1937-11eb-836e-dfd2cc9b1e58.png)  
 **BT_CAMP**  
 Type: Overworld  
@@ -27,4 +27,47 @@ Credit: WanderingPoet
 Type: Overworld (Beach recommended)  
 Description: jungle log trees with coco plants hidden near the top. Leaves are persistent.  
 Credit: [https://www.planetminecraft.com/project/palm-trees-pack/](https://www.planetminecraft.com/project/palm-trees-pack/)  
-![2020-10-28_16 06 00](https://user-images.githubusercontent.com/71413112/97490819-bb3a7c00-1937-11eb-836e-dfd2cc9b1e58.png)  
+![2020-10-28_16 25 17](https://user-images.githubusercontent.com/71413112/97492962-a3182c00-193a-11eb-8e35-c263862291fb.png)  
+**BT_DARKOAKLOG**  
+Type: Overworld (Dark forest recommended)  
+Description: dark oak log with white + red mushrooms  
+Credit: WanderingPoet  
+![2020-10-28_16 32 37](https://user-images.githubusercontent.com/71413112/97493465-5da82e80-193b-11eb-8c6b-54e5b53775a7.png)  
+**BT_DUNGEON1**  
+Type: Underground  
+Description: Replacement for vanilla dungeons. Contains 2 chests, tnt traps, 1 zombie spawner, and 1 cave spider spawner  
+Credit: Davitdon  
+![2020-10-28_16 37 55](https://user-images.githubusercontent.com/71413112/97494643-f1c6c580-193c-11eb-8a45-c33b8a18bf0e.png)  
+**BT_FOSSIL 1 - 5**  
+Type: Underground  
+Description: 5 fossils made of bone blocks to uncover  
+Credit: Davitdon  
+![2020-10-28_16 50 34](https://user-images.githubusercontent.com/71413112/97495841-83830280-193e-11eb-818a-1b0ed6e924f1.png)
+![2020-10-28_16 51 02](https://user-images.githubusercontent.com/71413112/97495844-84b42f80-193e-11eb-84f3-e19445b55f76.png)
+![2020-10-28_16 51 17](https://user-images.githubusercontent.com/71413112/97495845-854cc600-193e-11eb-8396-0861113a748a.png)
+![2020-10-28_16 51 30](https://user-images.githubusercontent.com/71413112/97495847-854cc600-193e-11eb-98ec-feabe5c7bd91.png)
+![2020-10-28_16 51 38](https://user-images.githubusercontent.com/71413112/97495848-85e55c80-193e-11eb-8d47-48067f536b02.png)  
+**BT_GEODE 1 - 4**  
+Type: Underground  
+Description: 2 types of crystal caves, containing an abundance of valuable ores  
+Credit: WanderingPoet  
+![2020-10-28_17 00 07](https://user-images.githubusercontent.com/71413112/97496484-60a51e00-193f-11eb-9a66-cdea8c991b2e.png)
+![2020-10-28_17 01 02](https://user-images.githubusercontent.com/71413112/97496494-6438a500-193f-11eb-9a9b-9577df598d70.png)  
+**BT_ICECAVE**  
+Type: Underground  
+Description: Underground cave containing icicles  
+Credit: Davitdon  
+![2020-10-28_17 03 29](https://user-images.githubusercontent.com/71413112/97496632-9c3fe800-193f-11eb-9fbe-3cc1955a00fd.png)  
+**BT_IGLOO**  
+Type: Overworld (snowy biome recommended)  
+Description: Small igloo with a snowman out front  
+Credit: Davitdon  
+![2020-10-28_17 07 05](https://user-images.githubusercontent.com/71413112/97496974-2b4d0000-1940-11eb-913b-d3cf71f8f19c.png)  
+**BT_ISLAND 1 - 3**  
+Type: Sky (over oceans recommended)  
+Description: Floating islands in the sky! All 3 have 1 chest, and 2 of them have waterfalls which fall to the land below  
+Credit: WanderingPoet + \_Strawberrycow\_  
+![2020-10-28_17 11 12](https://user-images.githubusercontent.com/71413112/97499078-a82da900-1943-11eb-8c7d-ce7cae05ebba.png)
+![2020-10-28_17 19 14](https://user-images.githubusercontent.com/71413112/97499080-a8c63f80-1943-11eb-8b6c-bb4c2d6f34dc.png)
+![2020-10-28_17 29 40](https://user-images.githubusercontent.com/71413112/97499082-a95ed600-1943-11eb-8c15-a12d737ada10.png)  
+
