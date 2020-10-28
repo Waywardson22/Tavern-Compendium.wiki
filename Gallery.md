@@ -70,4 +70,37 @@ Credit: WanderingPoet + \_Strawberrycow\_
 ![2020-10-28_17 11 12](https://user-images.githubusercontent.com/71413112/97499078-a82da900-1943-11eb-8c7d-ce7cae05ebba.png)
 ![2020-10-28_17 19 14](https://user-images.githubusercontent.com/71413112/97499080-a8c63f80-1943-11eb-8b6c-bb4c2d6f34dc.png)
 ![2020-10-28_17 29 40](https://user-images.githubusercontent.com/71413112/97499082-a95ed600-1943-11eb-8c15-a12d737ada10.png)  
+**BT_LAMPPOST**  
+Type: Overworld  
+Description: A wooden bench with a lamp post to light up the dark  
+Credit: WanderingPoet  
+![2020-10-28_17 35 00](https://user-images.githubusercontent.com/71413112/97499410-2db15900-1944-11eb-8018-5392e18c52c8.png)  
+**BT_MONUMENT**  
+Type: Underwater  
+Description: Replaces vanilla ocean monuments. Contains several guardian spawners, 1 elder guardian, complex labyrinth, sponge rooms and gold room  
+Credit: Davitdon  
+![2020-10-28_18 03 23](https://user-images.githubusercontent.com/71413112/97501759-373cc000-1948-11eb-83cf-ead43c08a246.png)  
+**BT_OAKLOG**  
+Type: Overworld (Normal oak forest recommended)  
+Description: Oak log with red mushrooms  
+Credit: WanderingPoet  
+![2020-10-28_18 07 13](https://user-images.githubusercontent.com/71413112/97502006-a7e3dc80-1948-11eb-97a0-3d9c919a68f6.png)  
+**BT_POND**  
+Type: Overworld  
+Description: Pond with a small dock and a few salmon  
+Credit: WanderingPoet  
+![2020-10-28_18 10 02](https://user-images.githubusercontent.com/71413112/97502216-1163eb00-1949-11eb-8c54-a3c334ddb957.png)  
+**BT_RAFT**  
+Type: Overworld (Oceans recommended)  
+Description: Small raft with 1 chest  
+Credit: WanderingPoet  
+![2020-10-28_18 16 25](https://user-images.githubusercontent.com/71413112/97502606-d7471900-1949-11eb-95c1-21698d603cb8.png)  
+**BT_RUINPORTAL 1 - 3**  
+Type: Overworld  
+Description: replaces vanilla ruined portals. Each contains 1 chest. Portal 1 has 2 gold blocks, and Portal 2 has 3  
+Credit: WanderingPoet + Davitdon  
+![2020-10-28_18 20 41](https://user-images.githubusercontent.com/71413112/97503079-bd5a0600-194a-11eb-8cb0-43624057b2cb.png)
+![2020-10-28_18 21 02](https://user-images.githubusercontent.com/71413112/97503081-bdf29c80-194a-11eb-95f1-37dd5480fdd8.png)
+![2020-10-28_18 21 51](https://user-images.githubusercontent.com/71413112/97503083-be8b3300-194a-11eb-8885-2c0bcf426dd0.png)  
+
 
