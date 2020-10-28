@@ -23,3 +23,8 @@ Type: Overworld
 Description: Cozy campsite, with 1 chest located in the tent  
 Credit: WanderingPoet  
 ![2020-10-28_15 57 10](https://user-images.githubusercontent.com/71413112/97489788-5fbbbe80-1936-11eb-96e9-a4976cc11a7c.png)  
+**BT_COCOTREE 1 - 3**  
+Type: Overworld (Beach recommended)  
+Description: jungle log trees with coco plants hidden near the top. Leaves are persistent.  
+Credit: [https://www.planetminecraft.com/project/palm-trees-pack/](https://www.planetminecraft.com/project/palm-trees-pack/)  
+![2020-10-28_16 06 00](https://user-images.githubusercontent.com/71413112/97490819-bb3a7c00-1937-11eb-836e-dfd2cc9b1e58.png)  
