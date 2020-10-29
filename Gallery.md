@@ -112,47 +112,53 @@ Credit: Base structure: [Yung's Better Mineshafts](https://www.curseforge.com/mi
 Type: Underwater (Oceans recommended)  
 Description: Shipwrecks at the bottom of the ocean. Will either be the back half, front half, or whole depending on schematic. Each shipwreck has at least 1 chest.  
 Credit: Repurposed from: [https://www.planetminecraft.com/project/ship-wreck-3297108/](https://www.planetminecraft.com/project/ship-wreck-3297108/)  
-  
+![2020-10-29_10 07 13](https://user-images.githubusercontent.com/71413112/97587533-deb20500-19d1-11eb-8493-453787661764.png)
+![2020-10-29_10 07 43](https://user-images.githubusercontent.com/71413112/97587539-df4a9b80-19d1-11eb-95d0-5ec71c8fb9cc.png)
+![2020-10-29_10 30 03](https://user-images.githubusercontent.com/71413112/97587540-dfe33200-19d1-11eb-8275-455094bae517.png)  
 **BT_SILVERTRAP**  
 Type: Underground  
 Description: A fiendish trap! The stone is infested, and inside rests a silverfish spawner and 1 chest.  
 Credit: Davitdon  
-  
+![2020-10-29_10 33 19](https://user-images.githubusercontent.com/71413112/97587843-3badbb00-19d2-11eb-8c7a-521de3391a42.png)  
 **BT_SKYBISON**  
 Type: Sky  
 Description: A friendly sky bison from a popular cartoon  
 Credit: \_Strawberrycow\_  
-  
+![2020-10-29_10 34 34](https://user-images.githubusercontent.com/71413112/97587971-626bf180-19d2-11eb-82b6-732515f7085a.png)  
 **BT_SPRUCELOG**  
 Type: Overworld (Tagia forest recommended)  
-Description: A spruce log with some mushrooms  
+Description: A spruce log with some white mushrooms  
 Credit: WanderingPoet  
-  
+![2020-10-29_10 36 22](https://user-images.githubusercontent.com/71413112/97588304-becf1100-19d2-11eb-8365-626fa37fb313.png)  
 **BT_STRONGHOLD**  
 Type: Underground  
-Description: Replaces vanilla stronghold. Includes 1 empty end portal, # chests, a sand maze, and a library  
+Description: Replaces vanilla stronghold. Includes 1 empty end portal, 5 chests, a confusing inner maze, and a library  
 Credit: Davitdon  
-  
+![2020-10-29_10 40 04](https://user-images.githubusercontent.com/71413112/97588951-5df40880-19d3-11eb-82d1-054a317559f0.png)
+![2020-10-29_10 40 59](https://user-images.githubusercontent.com/71413112/97588959-5fbdcc00-19d3-11eb-8192-334aaddb4021.png)
+![2020-10-29_10 41 19](https://user-images.githubusercontent.com/71413112/97588968-62202600-19d3-11eb-9e08-e74fd381063b.png)  
 **BT_WAGON**  
 Type: Overworld  
 Description: An abandoned wagon loaded with cargo. Contains 3 chests  
 Credit: andreaisloading  
-  
+![2020-10-29_10 48 49](https://user-images.githubusercontent.com/71413112/97589969-88929100-19d4-11eb-888c-01b17c9c2617.png)  
 **BT_WATERRUIN 1 - 5**  
 Type: Underwater  
 Description: replaces vanilla ocean ruins. Most ruins have 1 chest, and will spawn a set amount of drowned  
 Credit:  repurposed from: [https://www.planetminecraft.com/project/a-set-of-decorative-ruins/](https://www.planetminecraft.com/project/a-set-of-decorative-ruins/)  
-  
+![2020-10-29_10 55 08](https://user-images.githubusercontent.com/71413112/97592331-e88a3700-19d6-11eb-8002-4ebc14330a7e.png)
+![2020-10-29_10 57 24](https://user-images.githubusercontent.com/71413112/97592337-e9bb6400-19d6-11eb-92a4-48f1a2286df6.png)
+![2020-10-29_11 00 16](https://user-images.githubusercontent.com/71413112/97592341-ea53fa80-19d6-11eb-8bc8-3a06793d10ee.png)
+![2020-10-29_11 01 08](https://user-images.githubusercontent.com/71413112/97592346-eaec9100-19d6-11eb-8b05-ae58012822ad.png)
+![2020-10-29_11 01 51](https://user-images.githubusercontent.com/71413112/97592349-eb852780-19d6-11eb-81e2-628806d7c877.png)  
 **BT_WITCHHUT**  
 Type: Overworld (Swamp recommended)  
 Description: Replacement for vanilla witch hut. Includes 1 chest and 1 witch  
 Credit: ???  
-  
+![2020-10-29_11 16 16](https://user-images.githubusercontent.com/71413112/97593593-381d3280-19d8-11eb-921c-da6ad76b096e.png)  
 **BT_WIZTOWER**  
 Type: Overworld  
 Description: Stone and red nether brick tower. They say a master Illusioner and his beast reside in the tower...  
 Credit: \_Strawberrycow\_  
-  
-
-
+![2020-10-29_11 21 04](https://user-images.githubusercontent.com/71413112/97594255-e2955580-19d8-11eb-9e2e-747dc35ec974.png)  
 
