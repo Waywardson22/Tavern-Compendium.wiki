@@ -12,4 +12,4 @@ Head over to the page to download the compendium.
 
 Feel free to use these schematics in your RWG worlds!
 
-~ WanderingPoet
+~** WanderingPoet**
