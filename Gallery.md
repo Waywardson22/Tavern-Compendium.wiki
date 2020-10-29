@@ -139,7 +139,7 @@ Credit: Davitdon
 ![2020-10-29_10 41 19](https://user-images.githubusercontent.com/71413112/97588968-62202600-19d3-11eb-9e08-e74fd381063b.png)  
 **BT_WAGON**  
 Type: Overworld  
-Description: An abandoned wagon loaded with cargo. Contains 3 chests  
+Description: An abandoned wagon loaded with cargo. Contains 2 chests  
 Credit: andreaisloading  
 ![2020-10-29_10 48 49](https://user-images.githubusercontent.com/71413112/97589969-88929100-19d4-11eb-888c-01b17c9c2617.png)  
 **BT_WATERRUIN 1 - 5**  
@@ -158,7 +158,7 @@ Credit: ???
 ![2020-10-29_11 16 16](https://user-images.githubusercontent.com/71413112/97593593-381d3280-19d8-11eb-921c-da6ad76b096e.png)  
 **BT_WIZTOWER**  
 Type: Overworld  
-Description: Stone and red nether brick tower. They say a master Illusioner and his beast reside in the tower...  
+Description: Stone and red nether brick tower. They say a master Illusioner and his beast reside in the tower... Contains 1 chest  
 Credit: \_Strawberrycow\_  
 ![2020-10-29_11 21 04](https://user-images.githubusercontent.com/71413112/97594255-e2955580-19d8-11eb-9e2e-747dc35ec974.png)  
 
