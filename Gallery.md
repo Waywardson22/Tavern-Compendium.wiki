@@ -148,6 +148,11 @@ Type: Overworld (Swamp recommended)
 Description: Replacement for vanilla witch hut. Includes 1 chest and 1 witch  
 Credit: ???  
   
+**BT_WIZTOWER**  
+Type: Overworld  
+Description: Stone and red nether brick tower. They say a master Illusioner and his beast reside in the tower...  
+Credit: \_Strawberrycow\_  
+  
 
 
 
