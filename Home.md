@@ -1,4 +1,8 @@
---------------- Tavern Compendium ---------------
+![TCLogo](https://user-images.githubusercontent.com/71413112/97602370-9b5f9280-19e1-11eb-9c7b-4a4ba4d67dd9.png)  
+  
+  
+
+![Tavern Compendium](https://user-images.githubusercontent.com/71413112/97601102-2fc8f580-19e0-11eb-9327-320350bcb690.png)  
 
 Welcome! Here you will find a list of schematics to be used with RWG. These schematics were developed by either by me, one of my players, or adapted from another source. I will attempt to properly credit the builds as best I can.
 
@@ -8,4 +12,4 @@ Head over to the page to download the compendium.
 
 Feel free to use these schematics in your RWG worlds!
 
-
+- WanderingPoet
