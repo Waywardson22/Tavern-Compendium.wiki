@@ -6,7 +6,7 @@
 
 Welcome! Here you will find a list of schematics to be used with RWG. These schematics were developed either by myself, one of my players, or adapted from another source.
 
-Check out the [Gallery](https://github.com/Waywardson22/Tavern-Compendium/wiki/Gallery) for an image of each schematic, and some basic info.
+Check out the [Gallery](https://github.com/Waywardson22/Tavern-Compendium/wiki/Gallery) for an image of each schematic, and some basic info.  
 Head over to [Installation](https://github.com/Waywardson22/Tavern-Compendium/wiki/Installation) for a quick summary on how to get these structures generating in your RWG world.  
 
 Download the compendium using the links below:  
