@@ -8,7 +8,7 @@ Welcome! Here you will find a list of schematics to be used with RWG. These sche
 
 Check out the [Gallery](https://github.com/Waywardson22/Tavern-Compendium/wiki/Gallery) for an image of each schematic, and some basic info.
 
-Download the compendium using the links below:
+Download the compendium using the links below:  
 [**GitHub Download**](https://github.com/Waywardson22/Tavern-Compendium)  
 [**MediaFire Download**](http://www.mediafire.com/file/wnu4j02e8azt35g/TavernCompendium.zip/file)
 
