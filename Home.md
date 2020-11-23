@@ -11,7 +11,7 @@ Head over to [Installation](https://github.com/Waywardson22/Tavern-Compendium/wi
 
 Download the compendium using the links below:  
 [**GitHub Download**](https://github.com/Waywardson22/Tavern-Compendium)  
-[**MediaFire Download**](http://www.mediafire.com/file/wnu4j02e8azt35g/TavernCompendium.zip/file)
+[**MediaFire Download**](http://www.mediafire.com/file/fr9t2rjojyjf424/TavernCompendium.zip/file)
 
 Feel free to use these schematics in your RWG worlds!
 
